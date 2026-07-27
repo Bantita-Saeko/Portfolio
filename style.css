@@ -1,0 +1,30 @@
+/* Custom Animations & Styles */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Custom Scrollbar สำหรับ Modal */
+#test-modal::-webkit-scrollbar {
+  width: 6px;
+}
+#test-modal::-webkit-scrollbar-track {
+  background: transparent;
+}
+#test-modal::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+#test-modal::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

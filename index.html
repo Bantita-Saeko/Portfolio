@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Software Tester Portfolio</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen bg-sky-50/40 text-slate-700 font-sans selection:bg-sky-500 selection:text-white antialiased relative overflow-x-hidden">
+
+    <!-- Header / Hero Section -->
+    <header class="max-w-5xl mx-auto px-6 pt-16 pb-12 sm:pt-20 sm:pb-16">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-center">
+            
+            <!-- Left Info -->
+            <div class="md:col-span-7 space-y-5 text-center md:text-left order-2 md:order-1">
+                <div>
+                    <span class="inline-flex items-center gap-1.5 px-3.5 py-1 text-xs font-semibold tracking-wider text-sky-800 bg-sky-100/90 rounded-full border border-sky-200/50">
+                        <i data-lucide="shield-check" class="w-3.5 h-3.5 text-sky-600"></i> Software Tester Portfolio
+                    </span>
+                </div>
+                <h1 id="profile-name" class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight">
+                    <!-- JS Rendering -->
+                </h1>
+                <p id="profile-title" class="text-lg sm:text-xl font-medium text-sky-600">
+                    <!-- JS Rendering -->
+                </p>
+                <p id="profile-about" class="text-slate-600 text-sm sm:text-base leading-relaxed pt-1">
+                    <!-- JS Rendering -->
+                </p>
+
+                <!-- 📌 ส่วนติดต่อ + ปุ่ม Resume ที่จัดเรียงเป็นระเบียบ -->
+                <div class="space-y-4 pt-2">
+                    <div class="flex flex-wrap justify-center md:justify-start items-center gap-2.5 text-xs sm:text-sm text-slate-600">
+                        <span class="inline-flex items-center gap-1.5 bg-white/90 backdrop-blur-xs px-3.5 py-2 rounded-xl border border-slate-200/80 shadow-2xs">
+                            <i data-lucide="mail" class="w-4 h-4 text-sky-500"></i> <span id="profile-email"></span>
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 bg-white/90 backdrop-blur-xs px-3.5 py-2 rounded-xl border border-slate-200/80 shadow-2xs">
+                            <i data-lucide="phone" class="w-4 h-4 text-sky-500"></i> <span id="profile-phone"></span>
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 bg-white/90 backdrop-blur-xs px-3.5 py-2 rounded-xl border border-slate-200/80 shadow-2xs">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-sky-500"></i> <span id="profile-location"></span>
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 bg-white/90 backdrop-blur-xs px-3.5 py-2 rounded-xl border border-slate-200/80 shadow-2xs">
+                            <i data-lucide="folder-git-2" class="w-4 h-4 text-sky-500"></i> <span id="profile-github"></span>
+                        </span>
+                    </div>
+
+                    <div class="flex justify-center md:justify-start">
+                        <a id="resume-download-btn" href="#" download class="inline-flex items-center justify-center gap-2 bg-sky-600 hover:bg-sky-700 active:bg-sky-800 text-white font-semibold text-sm px-5 py-2.5 rounded-xl shadow-xs transition-all duration-200 hover:shadow-md hover:-translate-y-0.5">
+                            <i data-lucide="file-text" class="w-4 h-4"></i> Download Resume (PDF)
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Avatar -->
+            <div class="md:col-span-5 flex justify-center md:justify-end order-1 md:order-2">
+                <div class="relative group">
+                    <div class="absolute -inset-2 bg-gradient-to-tr from-sky-400 via-blue-400 to-indigo-400 rounded-[2.5rem] blur-xl opacity-35 group-hover:opacity-55 transition duration-500"></div>
+                    <div class="relative p-2.5 bg-white/60 backdrop-blur-md rounded-[2.2rem] shadow-xl border border-white/80">
+                        <div class="relative overflow-hidden rounded-[1.7rem] w-44 h-44 sm:w-52 sm:h-52 md:w-60 md:h-60 bg-slate-100">
+                            <img id="profile-avatar" src="" alt="Profile" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition duration-500 ease-out">
+                        </div>
+                    </div>
+
+                    <!-- 🟢 Badge สถานะ Online -->
+                    <div class="absolute -bottom-2 -right-1 bg-white/95 backdrop-blur-md px-3.5 py-1.5 rounded-full shadow-md border border-slate-200/80 flex items-center gap-2">
+                        <span class="relative flex h-2.5 w-2.5">
+                          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                          <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+                        </span>
+                        <span class="text-[11px] font-semibold text-slate-700 tracking-wide">Online</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Live Automation Terminal Simulator -->
+    <section class="max-w-5xl mx-auto px-6 pb-12">
+        <div class="bg-slate-900 rounded-2xl shadow-lg border border-slate-800 overflow-hidden text-xs font-mono">
+            <div class="bg-slate-800/80 px-4 py-2.5 flex items-center justify-between border-b border-slate-700/50">
+                <div class="flex items-center gap-2">
+                    <span class="w-3 h-3 rounded-full bg-rose-500"></span>
+                    <span class="w-3 h-3 rounded-full bg-amber-500"></span>
+                    <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
+                    <span class="text-slate-400 ml-2 font-sans font-medium text-[11px]">automation-execution.log</span>
+                </div>
+                <span class="text-emerald-400 flex items-center gap-1.5"><i data-lucide="play-circle" class="w-3.5 h-3.5"></i> Running Suite</span>
+            </div>
+            <div class="p-4 space-y-2 text-slate-300">
+                <p class="text-slate-500">$ robot --outputdir ./reports test_suites/regression.robot</p>
+                <p class="text-emerald-400">✓ [PASS] TC-001: Verify User Authentication API - Status 200 OK (120ms)</p>
+                <p class="text-emerald-400">✓ [PASS] TC-002: E-Commerce Cart Checkout Flow - Selenium Grid (850ms)</p>
+                <p class="text-emerald-400">✓ [PASS] TC-003: Boundary Value Analysis on Payment Form (310ms)</p>
+                <p class="text-sky-400 font-bold pt-1">===========================================================</p>
+                <p class="text-slate-200">TEST SUITE RESULT: <span class="text-emerald-400 font-bold">3 PASSED</span>, <span class="text-rose-400 font-bold">0 FAILED</span> (Execution Time: 1.28s)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="max-w-5xl mx-auto px-6 space-y-20 pb-24">
+
+        <!-- Section 1: Testing & Tools -->
+        <section class="space-y-6">
+            <div class="flex items-center justify-between border-b border-slate-200/80 pb-4">
+                <div class="flex items-center gap-2.5">
+                    <div class="p-2 bg-sky-500 text-white rounded-xl shadow-2xs">
+                        <i data-lucide="bug" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Testing Tools & Skills</h2>
+                        <p class="text-xs text-slate-500 mt-0.5">เครื่องมือและภาษาที่ใช้ในการทดสอบซอฟต์แวร์</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tech-skills-container" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3.5">
+                <!-- JS Rendering -->
+            </div>
+        </section>
+
+        <!-- Section 2: Soft Skills -->
+        <section class="space-y-6">
+            <div class="flex items-center gap-2.5 border-b border-slate-200/80 pb-4">
+                <div class="p-2 bg-sky-500 text-white rounded-xl shadow-2xs">
+                    <i data-lucide="brain" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <h2 class="text-xl sm:text-2xl font-bold text-slate-900">QA Soft Skills</h2>
+                    <p class="text-xs text-slate-500 mt-0.5">ทักษะความสามารถในการวิเคราะห์และทำงานร่วมกับทีม</p>
+                </div>
+            </div>
+
+            <div id="soft-skills-container" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <!-- JS Rendering -->
+            </div>
+        </section>
+
+        <!-- Section 3: Testing Projects -->
+        <section class="space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200/80 pb-4">
+                <div class="flex items-center gap-2.5">
+                    <div class="p-2 bg-sky-500 text-white rounded-xl shadow-2xs">
+                        <i data-lucide="file-check-2" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Projects & Test Suites</h2>
+                        <p class="text-xs text-slate-500 mt-0.5">ผลงานการออกแบบชุดทดสอบและระบบ Automation</p>
+                    </div>
+                </div>
+
+                <!-- Filter Tabs -->
+                <div class="flex gap-1.5 bg-slate-200/60 p-1 rounded-xl text-xs font-semibold">
+                    <button onclick="filterProjects('all')" class="project-btn px-3 py-1.5 rounded-lg bg-white shadow-2xs text-sky-600">All</button>
+                    <button onclick="filterProjects('Web Testing')" class="project-btn px-3 py-1.5 rounded-lg text-slate-600 hover:text-slate-900">Web</button>
+                    <button onclick="filterProjects('API Testing')" class="project-btn px-3 py-1.5 rounded-lg text-slate-600 hover:text-slate-900">API</button>
+                </div>
+            </div>
+
+            <div id="projects-container" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- JS Rendering -->
+            </div>
+        </section>
+
+        <!-- Section 4: Certificates -->
+        <section class="space-y-6">
+            <div class="flex items-center gap-2.5 border-b border-slate-200/80 pb-4">
+                <div class="p-2 bg-sky-500 text-white rounded-xl shadow-2xs">
+                    <i data-lucide="award" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <h2 class="text-xl sm:text-2xl font-bold text-slate-900">QA Certificates</h2>
+                    <p class="text-xs text-slate-500 mt-0.5">ใบรับรองการฝึกอบรมด้านการทดสอบซอฟต์แวร์</p>
+                </div>
+            </div>
+
+            <div id="certs-container" class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <!-- JS Rendering -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Interactive Test Case Modal / Drawer -->
+    <div id="test-modal" class="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs hidden items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-7 space-y-5 shadow-2xl border border-slate-100 max-h-[90vh] overflow-y-auto">
+            
+            <div class="flex items-center justify-between border-b pb-4">
+                <div class="flex items-center gap-2.5">
+                    <div class="p-2 bg-sky-100 text-sky-600 rounded-xl">
+                        <i data-lucide="clipboard-check" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs font-bold text-sky-600 uppercase tracking-wider">Test Execution Report</p>
+                        <h3 id="modal-project-title" class="text-base font-bold text-slate-900">Test Case Specification</h3>
+                    </div>
+                </div>
+                <button onclick="closeModal()" class="p-1.5 text-slate-400 hover:text-slate-600 hover:bg-slate-100 rounded-lg transition-colors">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <div id="modal-content" class="space-y-4 text-xs text-slate-600">
+                <!-- JS Content Rendering -->
+            </div>
+
+            <div class="pt-2 border-t flex justify-end">
+                <button onclick="closeModal()" class="px-5 py-2.5 bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold rounded-xl transition-colors">
+                    Close Specification
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 🔍 Lightbox Modal สำหรับซูมรูป Certificate -->
+    <div id="cert-lightbox" onclick="closeCertLightbox()" class="fixed inset-0 z-50 bg-slate-900/80 backdrop-blur-sm hidden items-center justify-center p-4 transition-all duration-300 cursor-zoom-out">
+        <div class="relative max-w-4xl w-full flex flex-col items-center justify-center space-y-3" onclick="event.stopPropagation()">
+            <button onclick="closeCertLightbox()" class="absolute -top-10 right-0 text-white/80 hover:text-white flex items-center gap-1 text-xs font-semibold bg-white/10 px-3 py-1.5 rounded-full backdrop-blur-md">
+                <i data-lucide="x" class="w-4 h-4"></i> Close (Esc)
+            </button>
+            <img id="lightbox-img" src="" alt="Certificate Large View" class="max-h-[85vh] w-auto object-contain rounded-2xl shadow-2xl border border-white/20">
+            <p id="lightbox-title" class="text-white font-medium text-sm text-center bg-slate-900/90 px-4 py-2 rounded-xl border border-slate-700/50 backdrop-blur-md"></p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-200/80 bg-white/80 backdrop-blur-xs py-8 text-center text-xs text-slate-500">
+        <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p>© <span id="year"></span> Minimal QA Portfolio. All rights reserved.</p>
+            <div class="flex items-center gap-4">
+                <a id="github-link" href="#" target="_blank" class="hover:text-sky-600 transition-colors">
+                    <i data-lucide="github" class="w-4 h-4"></i>
+                </a>
+                <a id="email-link" href="#" class="hover:text-sky-600 transition-colors">
+                    <i data-lucide="mail" class="w-4 h-4"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+<!-- 🔍 Lightbox Modal สำหรับซูมรูป Project Image -->
+    <div id="project-lightbox" onclick="closeProjectLightbox()" class="fixed inset-0 z-50 bg-slate-900/80 backdrop-blur-sm hidden items-center justify-center p-4 transition-all duration-300 cursor-zoom-out">
+        <div class="relative max-w-5xl w-full flex flex-col items-center justify-center space-y-3" onclick="event.stopPropagation()">
+            <button onclick="closeProjectLightbox()" class="absolute -top-10 right-0 text-white/80 hover:text-white flex items-center gap-1 text-xs font-semibold bg-white/10 px-3 py-1.5 rounded-full backdrop-blur-md">
+                <i data-lucide="x" class="w-4 h-4"></i> Close (Esc)
+            </button>
+            <img id="project-lightbox-img" src="" alt="Project Image Large View" class="max-h-[85vh] w-auto object-contain rounded-2xl shadow-2xl border border-white/20">
+            <p id="project-lightbox-title" class="text-white font-medium text-sm text-center bg-slate-900/90 px-4 py-2 rounded-xl border border-slate-700/50 backdrop-blur-md"></p>
+        </div>
+    </div>
+
+    <!-- Custom JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
