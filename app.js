@@ -151,19 +151,19 @@ const certificates = [
     title: "เทคนิคการวางแผน Test Plan, การสร้าง Test Case และรายงานผลด้วย Test Report",
     issuer: "FutureSkill",
     date: "2026",
-    image: ""
+    image: "./assets/certificates/certificates_4.png"
   },
   {
     title: "Manual Testing <br> และเครื่องมือต่างๆ ในการจัดการ Test",
     issuer: "FutureSkill",
     date: "2026",
-    image: ""
+    image: "./assets/certificates/certificates_5.png"
   },
   {
     title: "ทดสอบเว็บแอปพลิเคชันด้วย <br> Robot Framework และ Selenium",
     issuer: "FutureSkill",
     date: "2026",
-    image: ""
+    image: "./assets/certificates/certificates_6.png"
   },
   {
     title: "ทดสอบประสิทธิภาพของเว็บ <br> (Performance Testing) ด้วย JMeter",
