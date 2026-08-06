@@ -9,7 +9,7 @@ const profile = {
   phone: "062-245-1491",
   location: "นครปฐม, ประเทศไทย",
   github: "github.com/Bantita-Saeko",
-  resumeUrl: "./resume.pdf", // วางไฟล์ resume.pdf ของคุณในโฟลเดอร์เดียวกัน
+  resumeUrl: "./assets/resume/Resume_664230019.pdf",
   avatar: "./assets/image/personal.png"
 };
 
@@ -23,7 +23,9 @@ const technicalSkills = [
   { name: "MySQL Database", level: "Elementary", iconUrl: "https://cdn.simpleicons.org/mysql/4479A1" },
   { name: "Jmeter", level: "Basic", iconUrl: "https://cdn.simpleicons.org/apachejmeter/D22128" },
   { name: "Google Sheets", level: "Intermediate", iconUrl: "https://cdn.simpleicons.org/googlesheets/34A853" },
-  { name: "n8n", level: "Elementary", iconUrl: "https://cdn.simpleicons.org/n8n/EA4B71" }
+  { name: "n8n", level: "Elementary", iconUrl: "https://cdn.simpleicons.org/n8n/EA4B71" },
+  { name: "Artillery", level: "Elementary", iconUrl: "" },
+  { name: "Google Lighthouse", level: "Elementary", iconUrl: "" }
 ];
 
 const softSkills = [
@@ -36,12 +38,13 @@ const softSkills = [
 const projects = [
   {
     id: 1,
-    title: "Gamification Classroom Management Web Automation Testing",
+    title: "Web Automation Testing <br> Gamification Classroom Management",
     category: "Web Testing",
     description: "โปรเจกต์เขียน Automation Script ทดสอบระบบเกมมิฟิเคชันเพื่อการจัดการชั้นเรียน ในส่วนฟังก็ชัน 3 ส่วน ได้แก่ ผู้สอน, ผู้เรียน และ ผู้ดูและระบบ",
+    githubUrl: "https://github.com/Bantita-Saeko/gamification-test-automation.git",
     projectUrl: "https://dev.ikmcw.xyz",
     image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=800&auto=format&fit=crop",
-    tags: ["Robot Framework", "Selenium", "Python", "Allure Report"],
+    tags: ["Robot Framework", "Selenium", "Python", "YAML" ,"Allure Report"],
     testDetails: {
       suiteName: "TS-01: Gamification Classroom Management",
       preConditions: "User is logged in with valid account, items are available in stock.",
@@ -61,11 +64,12 @@ const projects = [
   },
   {
     id: 2,
-    title: "Online Shop",
-    category: "Web Testing",
+    title: "RESTful API Testing Suite Online Shop",
+    category: "API Testing",
     description: "โปรเจกต์เขียน Automation Script ทดสอบระบบเกมมิฟิเคชันเพื่อการจัดการชั้นเรียน ในส่วนฟังก็ชัน 3 ส่วน ได้แก่ ผู้สอน, ผู้เรียน และ ผู้ดูและระบบ",
-    image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=800&auto=format&fit=crop",
-    tags: ["Robot Framework", "Selenium", "Python", "Allure Report"],
+    projectUrl: "https://app-616293a4-6eae-4ee5-936c-e39729027bdd.cleverapps.io/",
+    image: "./assets/mockup/mockup-API-Testing.png",
+    tags: ["Postman", "Newman", "JSON", "REST API"],
     testDetails: {
       suiteName: "TS-01: Gamification Classroom Management",
       preConditions: "User is logged in with valid account, items are available in stock.",
@@ -84,11 +88,11 @@ const projects = [
   },
   {
     id: 3,
-    title: "RESTful API Testing Suite Online Shop",
-    category: "API Testing",
+    title: "Performance Testing Suite <br> Gamification Classroom Management",
+    category: "Performance Testing",
     description: "การทดสอบประสิทธิภาพและเงื่อนไขความถูกต้องของ API ระบบหลังบ้าน โดยใช้ Postman Collection ร่วมกับ Newman เพื่อรัน Automated API Test บน CLI",
     image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=800&auto=format&fit=crop",
-    tags: ["Postman", "Newman", "JSON", "REST API"],
+    tags: ["Google Lighthouse", "Documents"],
     testDetails: {
       suiteName: "TS-02: Authentication & Payment REST API Suite",
       preConditions: "API Server running on Staging env, Bearer Token generated.",
@@ -106,11 +110,11 @@ const projects = [
   },
   {
     id: 4,
-    title: "RESTful API Testing Suite",
-    category: "API Testing",
+    title: "Load Testing Suite <br> Gamification Classroom Management",
+    category: "Load Testing",
     description: "การทดสอบประสิทธิภาพและเงื่อนไขความถูกต้องของ API ระบบหลังบ้าน โดยใช้ Postman Collection ร่วมกับ Newman เพื่อรัน Automated API Test บน CLI",
     image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=800&auto=format&fit=crop",
-    tags: ["Postman", "Newman", "JSON", "REST API"],
+    tags: ["Artillery", "YAML", "Javascript"],
     testDetails: {
       suiteName: "TS-02: Authentication & Payment REST API Suite",
       preConditions: "API Server running on Staging env, Bearer Token generated.",
@@ -360,33 +364,53 @@ function renderProjects(data) {
             ${project.tags.map(tag => `<span class="px-2.5 py-1 text-[11px] font-medium text-slate-600 bg-slate-100 rounded-md">${tag}</span>`).join('')}
           </div>
           
-          <!-- ปุ่มคู่สีฟ้าด้านล่างสุด -->
-          <div class="grid grid-cols-2 gap-2 pt-2 border-t border-slate-100">
-            <!-- ปุ่ม 1: Inspect Test Case -->
-            <button 
-              onclick="openModal(${project.id})" 
-              class="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 bg-sky-600 hover:bg-sky-700 active:bg-sky-800 text-white rounded-xl text-xs font-bold transition-all shadow-2xs hover:shadow-xs"
-            >
-              <i data-lucide="clipboard-list" class="w-3.5 h-3.5"></i> Inspect Test Case
-            </button>
+         <!-- 📌 โครงสร้างปุ่ม 3 ปุ่มฉบับปรับปรุงความสูงและระยะเท่ากันเป๊ะ -->
+          <div class="space-y-2 pt-3 border-t border-slate-100">
+            
+            <!-- แถวบน: ปุ่มคู่ Inspect Test Case + GitHub -->
+            <div class="grid grid-cols-2 gap-2.5">
+              <!-- ปุ่ม 1: Inspect Test Case -->
+              <button 
+                onclick="openModal(${project.id})" 
+                class="w-full h-10 inline-flex items-center justify-center gap-1.5 px-3 bg-sky-600 hover:bg-sky-700 active:bg-sky-800 text-white rounded-xl text-xs font-bold transition-all shadow-2xs hover:shadow-xs"
+              >
+                <i data-lucide="clipboard-list" class="w-4 h-4 flex-shrink-0"></i> Inspect Test Case
+              </button>
 
-            <!-- ปุ่ม 2: ไปยังเว็บจริง -->
+              <!-- ปุ่ม 2: ไปยัง GitHub -->
+              ${project.githubUrl ? `
+                <a 
+                  href="${project.githubUrl}" 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  class="w-full h-10 inline-flex items-center justify-center gap-1.5 px-3 bg-slate-100 hover:bg-slate-200 active:bg-slate-300 text-slate-700 border border-slate-200/80 rounded-xl text-xs font-bold transition-all"
+                >
+                  <i data-lucide="book-marked" class="w-4 h-4 flex-shrink-0"></i> ไปยัง GitHub
+                </a>
+              ` : `
+                <button disabled class="w-full h-10 inline-flex items-center justify-center gap-1.5 px-3 bg-slate-100/70 text-slate-400 rounded-xl text-xs font-medium cursor-not-allowed border border-slate-200/50">
+                  <i data-lucide="github" class="w-4 h-4 text-slate-300 flex-shrink-0"></i> No GitHub
+                </button>
+              `}
+            </div>
+
+            <!-- แถวล่าง: ปุ่มไปหน้าเว็บจริง (เต็มความกว้าง) -->
             ${project.projectUrl ? `
               <a 
                 href="${project.projectUrl}" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                class="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 bg-sky-50 hover:bg-sky-100 active:bg-sky-200 text-sky-700 border border-sky-200/80 rounded-xl text-xs font-bold transition-all"
+                class="w-full h-10 inline-flex items-center justify-center gap-1.5 px-3 bg-sky-50 hover:bg-sky-100 active:bg-sky-200 text-sky-700 border border-sky-200/80 rounded-xl text-xs font-bold transition-all"
               >
-                <i data-lucide="external-link" class="w-3.5 h-3.5"></i> ไปยังเว็บจริง
+                <i data-lucide="external-link" class="w-4 h-4 flex-shrink-0"></i> ไปยังเว็บจริง
               </a>
             ` : `
-              <button disabled class="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 bg-slate-100 text-slate-400 rounded-xl text-xs font-medium cursor-not-allowed">
-                No Demo Link
+              <button disabled class="w-full h-10 inline-flex items-center justify-center gap-1.5 px-3 bg-slate-100/70 text-slate-400 rounded-xl text-xs font-medium cursor-not-allowed border border-slate-200/50">
+                <i data-lucide="external-link" class="w-4 h-4 text-slate-300 flex-shrink-0"></i> No Demo Link
               </button>
             `}
-          </div>
 
+          </div>
         </div>
       </div>
     </div>
