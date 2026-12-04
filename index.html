@@ -1,41 +1,75 @@
 <!DOCTYPE html>
-<html lang="th">
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Software Tester Portfolio</title>
+    <meta name="description" content="Bantita Saeko's software testing portfolio, featuring QA skills, automation projects, test suites, and certificates.">
     <!-- Tailwind CSS via CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <!-- Fonts Awesome -->
     <script src="https://unpkg.com/lucide@latest"></script>
     <!-- Custom Stylesheet -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body class="min-h-screen bg-sky-50/40 text-slate-700 font-sans selection:bg-sky-500 selection:text-white antialiased relative overflow-x-hidden">
 
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="site-nav__inner">
+            <a class="site-nav__brand" href="#top" aria-label="Saeko home">S A E K O</a>
+            <div class="site-nav__links">
+                <a href="#top" aria-current="page" data-i18n="navHome">Home</a>
+                <a href="#experience-section" data-i18n="navExperience">Experience</a>
+                <a href="#education-section" data-i18n="navEducation">Education</a>
+                <a href="#skills-section" data-i18n="navSkills">Skills</a>
+                <a href="#projects-section" data-i18n="navProjects">Projects</a>
+                <a href="#certificates-section" data-i18n="navCertificates">Certificates</a>
+            </div>
+            <div class="site-nav__actions">
+                <div class="language-picker">
+                    <button id="language-menu-toggle" class="language-picker__trigger" type="button" aria-label="Language" aria-haspopup="listbox" aria-expanded="false" aria-controls="language-menu">
+                        <i data-lucide="languages" class="language-picker__icon" aria-hidden="true"></i>
+                        <span id="language-current">English</span>
+                        <i data-lucide="chevron-down" class="language-picker__chevron" aria-hidden="true"></i>
+                    </button>
+                    <ul id="language-menu" class="language-picker__menu" role="listbox" aria-label="Language" hidden>
+                        <li role="option" tabindex="-1" data-language="en" aria-selected="true">English</li>
+                        <li role="option" tabindex="-1" data-language="th" aria-selected="false">ไทย</li>
+                        <li role="option" tabindex="-1" data-language="zh-TW" aria-selected="false">繁體中文</li>
+                    </ul>
+                </div>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">
+                    <i data-lucide="moon" class="w-4 h-4" aria-hidden="true"></i>
+                </button>
+                <a id="resume-download-btn" href="#" download class="site-nav__resume">
+                    <i data-lucide="download" class="w-4 h-4" aria-hidden="true"></i>
+                    <span data-i18n="downloadResume">Download Resume</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
     <!-- Header / Hero Section -->
-    <header class="max-w-5xl mx-auto px-6 pt-16 pb-12 sm:pt-20 sm:pb-16">
+    <header id="top" class="max-w-5xl mx-auto px-6 pt-16 pb-12 sm:pt-20 sm:pb-16">
         <div class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-center">
             
             <!-- Left Info -->
             <div class="md:col-span-7 space-y-5 text-center md:text-left order-2 md:order-1">
                 <div>
                     <span class="inline-flex items-center gap-1.5 px-3.5 py-1 text-xs font-semibold tracking-wider text-sky-800 bg-sky-100/90 rounded-full border border-sky-200/50">
-                        <i data-lucide="shield-check" class="w-3.5 h-3.5 text-sky-600"></i> Software Tester Portfolio
+                        <i data-lucide="shield-check" class="w-3.5 h-3.5 text-sky-600"></i> <span data-i18n="portfolioLabel">Software Tester Portfolio</span>
                     </span>
                 </div>
                 <h1 id="profile-name" class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight">
                     <!-- JS Rendering -->
                 </h1>
+                <p class="profile-nickname" data-i18n="nickname">Nickname: Ink</p>
                 <p id="profile-title" class="text-lg sm:text-xl font-medium text-sky-600">
                     <!-- JS Rendering -->
                 </p>
                 <p id="profile-about" class="text-slate-600 text-sm sm:text-base leading-relaxed pt-1">
                     <!-- JS Rendering -->
                 </p>
-
                 <!-- 📌 ส่วนติดต่อ + ปุ่ม Resume ที่จัดเรียงเป็นระเบียบ -->
                 <div class="space-y-4 pt-2">
                     <div class="flex flex-wrap justify-center md:justify-start items-center gap-2.5 text-xs sm:text-sm text-slate-600">
@@ -53,11 +87,6 @@
                         </span>
                     </div>
 
-                    <div class="flex justify-center md:justify-start">
-                        <a id="resume-download-btn" href="#" download class="inline-flex items-center justify-center gap-2 bg-sky-600 hover:bg-sky-700 active:bg-sky-800 text-white font-semibold text-sm px-5 py-2.5 rounded-xl shadow-xs transition-all duration-200 hover:shadow-md hover:-translate-y-0.5">
-                            <i data-lucide="file-text" class="w-4 h-4"></i> Download Resume (PDF)
-                        </a>
-                    </div>
                 </div>
             </div>
 
@@ -67,7 +96,7 @@
                     <div class="absolute -inset-2 bg-gradient-to-tr from-sky-400 via-blue-400 to-indigo-400 rounded-[2.5rem] blur-xl opacity-35 group-hover:opacity-55 transition duration-500"></div>
                     <div class="relative p-2.5 bg-white/60 backdrop-blur-md rounded-[2.2rem] shadow-xl border border-white/80">
                         <div class="relative overflow-hidden rounded-[1.7rem] w-44 h-44 sm:w-52 sm:h-52 md:w-60 md:h-60 bg-slate-100">
-                            <img id="profile-avatar" src="" alt="Profile" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition duration-500 ease-out">
+                            <img id="profile-avatar" src="" alt="Bantita Saeko" class="w-full h-full object-cover object-center transform group-hover:scale-105 transition duration-500 ease-out">
                         </div>
                     </div>
 
@@ -77,7 +106,7 @@
                           <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                           <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
                         </span>
-                        <span class="text-[11px] font-semibold text-slate-700 tracking-wide">Online</span>
+                        <span class="text-[11px] font-semibold text-slate-700 tracking-wide" data-i18n="online">Online</span>
                     </div>
                 </div>
             </div>
@@ -85,42 +114,108 @@
         </div>
     </header>
 
-    <!-- Live Automation Terminal Simulator -->
-    <section class="max-w-5xl mx-auto px-6 pb-12">
-        <div class="bg-slate-900 rounded-2xl shadow-lg border border-slate-800 overflow-hidden text-xs font-mono">
-            <div class="bg-slate-800/80 px-4 py-2.5 flex items-center justify-between border-b border-slate-700/50">
-                <div class="flex items-center gap-2">
-                    <span class="w-3 h-3 rounded-full bg-rose-500"></span>
-                    <span class="w-3 h-3 rounded-full bg-amber-500"></span>
-                    <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
-                    <span class="text-slate-400 ml-2 font-sans font-medium text-[11px]">automation-execution.log</span>
-                </div>
-                <span class="text-emerald-400 flex items-center gap-1.5"><i data-lucide="play-circle" class="w-3.5 h-3.5"></i> Running Suite</span>
-            </div>
-            <div class="p-4 space-y-2 text-slate-300">
-                <p class="text-slate-500">$ robot --outputdir ./reports test_suites/regression.robot</p>
-                <p class="text-emerald-400">✓ [PASS] TC-001: Verify User Authentication API - Status 200 OK (120ms)</p>
-                <p class="text-emerald-400">✓ [PASS] TC-002: E-Commerce Cart Checkout Flow - Selenium Grid (850ms)</p>
-                <p class="text-emerald-400">✓ [PASS] TC-003: Boundary Value Analysis on Payment Form (310ms)</p>
-                <p class="text-sky-400 font-bold pt-1">===========================================================</p>
-                <p class="text-slate-200">TEST SUITE RESULT: <span class="text-emerald-400 font-bold">3 PASSED</span>, <span class="text-rose-400 font-bold">0 FAILED</span> (Execution Time: 1.28s)</p>
-            </div>
-        </div>
-    </section>
-
     <!-- Main Content -->
     <main class="max-w-5xl mx-auto px-6 space-y-20 pb-24">
 
+        <!-- Internship Experience -->
+        <section id="experience-section" class="space-y-6">
+            <div class="flex items-center gap-2.5 border-b border-slate-200/80 pb-4">
+                <div class="p-2 bg-sky-500 text-white rounded-xl shadow-2xs">
+                    <i data-lucide="briefcase-business" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <h2 class="text-xl sm:text-2xl font-bold text-slate-900" data-i18n="experience">Experience</h2>
+                    <p class="text-xs text-slate-500 mt-0.5" data-i18n="internshipInTaiwan">Internship experience in Taiwan</p>
+                </div>
+            </div>
+
+            <article class="experience-card">
+                <div class="experience-card__top">
+                    <div>
+                        <p class="experience-card__eyebrow" data-i18n="internship">Internship</p>
+                        <h3>National Chin-Yi University of Technology</h3>
+                        <p class="experience-card__location">
+                            <i data-lucide="map-pin" class="w-4 h-4" aria-hidden="true"></i>
+                            <span data-i18n="taiwan">Taiwan</span>
+                        </p>
+                    </div>
+                    <p class="experience-card__date">
+                        <i data-lucide="calendar-days" class="w-4 h-4" aria-hidden="true"></i>
+                        <time datetime="2026-11-02">Nov 2, 2026</time>
+                        <span aria-hidden="true">–</span>
+                        <time datetime="2027-01-31">Jan 31, 2027</time>
+                    </p>
+                </div>
+                <div class="experience-project">
+                    <div class="experience-card__project">
+                        <span class="experience-card__project-icon">
+                            <i data-lucide="scan-eye" class="w-4 h-4" aria-hidden="true"></i>
+                        </span>
+                        <div>
+                            <p class="experience-card__project-label" data-i18n="project01">Project 01</p>
+                            <p class="experience-card__project-name">YOLOv7 Project</p>
+                        </div>
+                    </div>
+                    <div class="experience-gallery-section">
+                        <div class="experience-gallery__heading">
+                            <div>
+                                <p class="experience-card__project-label" data-i18n="projectGallery">Project Gallery</p>
+                                <p class="experience-gallery__hint" data-i18n="mockProjectPhotos">Mock images — replace with your project photos later</p>
+                            </div>
+                            <span class="experience-gallery__total">4 photos</span>
+                        </div>
+                        <div id="yolo-experience-gallery" class="experience-gallery"></div>
+                    </div>
+                </div>
+                <div class="experience-project">
+                    <div class="experience-card__project">
+                        <span class="experience-card__project-icon">
+                            <i data-lucide="box" class="w-4 h-4" aria-hidden="true"></i>
+                        </span>
+                        <div>
+                            <p class="experience-card__project-label" data-i18n="project02">Project 02</p>
+                            <p class="experience-card__project-name">3D Modeling &amp; Printing</p>
+                            <p class="experience-gallery__hint" data-i18n="fusionSummary">Designed with Autodesk Fusion and produced using a 3D printer.</p>
+                        </div>
+                    </div>
+                    <div class="experience-gallery-section">
+                        <div class="experience-gallery__heading">
+                            <div>
+                                <p class="experience-card__project-label" data-i18n="modelGallery">3D Model Gallery</p>
+                                <p class="experience-gallery__hint" data-i18n="mockModelPhotos">Mock images — replace with your design and print photos later</p>
+                            </div>
+                            <span class="experience-gallery__total">4 photos</span>
+                        </div>
+                        <div id="fusion-experience-gallery" class="experience-gallery"></div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section id="education-section" class="space-y-6">
+            <div class="flex items-center gap-2.5 border-b border-slate-200/80 pb-4">
+                <div class="p-2 bg-sky-500 text-white rounded-xl shadow-2xs">
+                    <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <h2 id="profile-title_education" class="text-xl sm:text-2xl font-bold text-slate-900" data-i18n="education">Education</h2>
+                    <p class="text-xs text-slate-500 mt-0.5" data-i18n="academicBackground">Academic background</p>
+                </div>
+            </div>
+
+            <div id="education-entries" class="education-list"></div>
+        </section>
+
         <!-- Section 1: Testing & Tools -->
-        <section class="space-y-6">
+        <section id="skills-section" class="space-y-6">
             <div class="flex items-center justify-between border-b border-slate-200/80 pb-4">
                 <div class="flex items-center gap-2.5">
                     <div class="p-2 bg-sky-500 text-white rounded-xl shadow-2xs">
                         <i data-lucide="bug" class="w-5 h-5"></i>
                     </div>
                     <div>
-                        <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Testing Tools & Skills</h2>
-                        <p class="text-xs text-slate-500 mt-0.5">เครื่องมือและภาษาที่ใช้ในการทดสอบซอฟต์แวร์</p>
+                        <h2 class="text-xl sm:text-2xl font-bold text-slate-900" data-i18n="testingSkills">Testing Tools & Skills</h2>
+                        <p class="text-xs text-slate-500 mt-0.5" data-i18n="testingSkillsSubtitle">Tools and languages used in software testing</p>
                     </div>
                 </div>
             </div>
@@ -131,14 +226,14 @@
         </section>
 
         <!-- Section 2: Soft Skills -->
-        <section class="space-y-6">
+        <section id="soft-skills-section" class="space-y-6">
             <div class="flex items-center gap-2.5 border-b border-slate-200/80 pb-4">
                 <div class="p-2 bg-sky-500 text-white rounded-xl shadow-2xs">
                     <i data-lucide="brain" class="w-5 h-5"></i>
                 </div>
                 <div>
-                    <h2 class="text-xl sm:text-2xl font-bold text-slate-900">QA Soft Skills</h2>
-                    <p class="text-xs text-slate-500 mt-0.5">ทักษะความสามารถในการวิเคราะห์และทำงานร่วมกับทีม</p>
+                    <h2 class="text-xl sm:text-2xl font-bold text-slate-900" data-i18n="softSkills">QA Soft Skills</h2>
+                    <p class="text-xs text-slate-500 mt-0.5" data-i18n="softSkillsSubtitle">Analysis and teamwork capabilities</p>
                 </div>
             </div>
 
@@ -148,25 +243,25 @@
         </section>
 
         <!-- Section 3: Testing Projects -->
-        <section class="space-y-6">
+        <section id="projects-section" class="space-y-6">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200/80 pb-4">
                 <div class="flex items-center gap-2.5">
                     <div class="p-2 bg-sky-500 text-white rounded-xl shadow-2xs">
                         <i data-lucide="file-check-2" class="w-5 h-5"></i>
                     </div>
                     <div>
-                        <h2 class="text-xl sm:text-2xl font-bold text-slate-900">Projects & Test Suites</h2>
-                        <p class="text-xs text-slate-500 mt-0.5">ผลงานการออกแบบชุดทดสอบและระบบ Automation</p>
+                        <h2 class="text-xl sm:text-2xl font-bold text-slate-900" data-i18n="projectsHeading">Projects & Test Suites</h2>
+                        <p class="text-xs text-slate-500 mt-0.5" data-i18n="projectsSubtitle">Test design and automation work</p>
                     </div>
                 </div>
 
                 <!-- Filter Tabs -->
                 <div class="flex gap-1.5 bg-slate-200/60 p-1 rounded-xl text-xs font-semibold">
-                    <button onclick="filterProjects('all')" class="project-btn px-3 py-1.5 rounded-lg bg-white shadow-2xs text-sky-600">All</button>
-                    <button onclick="filterProjects('Web Testing')" class="project-btn px-3 py-1.5 rounded-lg text-slate-600 hover:text-slate-900">Web</button>
-                    <button onclick="filterProjects('API Testing')" class="project-btn px-3 py-1.5 rounded-lg text-slate-600 hover:text-slate-900">API</button>
-                    <button onclick="filterProjects('Performance Testing')" class="project-btn px-3 py-1.5 rounded-lg text-slate-600 hover:text-slate-900">Performance</button>
-                    <button onclick="filterProjects('Load Testing')" class="project-btn px-3 py-1.5 rounded-lg text-slate-600 hover:text-slate-900">Load Testing</button>
+                    <button onclick="filterProjects('all')" data-category="all" data-i18n="filterAll" class="project-btn px-3 py-1.5 rounded-lg bg-white shadow-2xs text-sky-600">All</button>
+                    <button onclick="filterProjects('Web Testing')" data-category="Web Testing" data-i18n="filterWeb" class="project-btn px-3 py-1.5 rounded-lg text-slate-600 hover:text-slate-900">Web</button>
+                    <button onclick="filterProjects('API Testing')" data-category="API Testing" data-i18n="filterApi" class="project-btn px-3 py-1.5 rounded-lg text-slate-600 hover:text-slate-900">API</button>
+                    <button onclick="filterProjects('Performance Testing')" data-category="Performance Testing" data-i18n="filterPerformance" class="project-btn px-3 py-1.5 rounded-lg text-slate-600 hover:text-slate-900">Performance</button>
+                    <button onclick="filterProjects('Load Testing')" data-category="Load Testing" data-i18n="filterLoad" class="project-btn px-3 py-1.5 rounded-lg text-slate-600 hover:text-slate-900">Load Testing</button>
                 </div>
             </div>
 
@@ -176,14 +271,14 @@
         </section>
 
         <!-- Section 4: Certificates -->
-        <section class="space-y-6">
+        <section id="certificates-section" class="space-y-6">
             <div class="flex items-center gap-2.5 border-b border-slate-200/80 pb-4">
                 <div class="p-2 bg-sky-500 text-white rounded-xl shadow-2xs">
                     <i data-lucide="award" class="w-5 h-5"></i>
                 </div>
                 <div>
-                    <h2 class="text-xl sm:text-2xl font-bold text-slate-900">QA Certificates</h2>
-                    <p class="text-xs text-slate-500 mt-0.5">ใบรับรองการฝึกอบรมด้านการทดสอบซอฟต์แวร์</p>
+                    <h2 class="text-xl sm:text-2xl font-bold text-slate-900" data-i18n="certificatesHeading">QA Certificates</h2>
+                    <p class="text-xs text-slate-500 mt-0.5" data-i18n="certificatesSubtitle">Software testing training certificates</p>
                 </div>
             </div>
 
@@ -204,11 +299,11 @@
                         <i data-lucide="clipboard-check" class="w-5 h-5"></i>
                     </div>
                     <div>
-                        <p class="text-xs font-bold text-sky-600 uppercase tracking-wider">Test Execution Report</p>
-                        <h3 id="modal-project-title" class="text-base font-bold text-slate-900">Test Case Specification</h3>
+                        <p class="text-xs font-bold text-sky-600 uppercase tracking-wider" data-i18n="projectDetails">Project Details</p>
+                        <h3 id="modal-project-title" class="text-base font-bold text-slate-900" data-i18n="overview">Project Overview</h3>
                     </div>
                 </div>
-                <button onclick="closeModal()" class="p-1.5 text-slate-400 hover:text-slate-600 hover:bg-slate-100 rounded-lg transition-colors">
+                <button onclick="closeModal()" data-i18n-aria-label="close" class="p-1.5 text-slate-400 hover:text-slate-600 hover:bg-slate-100 rounded-lg transition-colors">
                     <i data-lucide="x" class="w-5 h-5"></i>
                 </button>
             </div>
@@ -219,7 +314,7 @@
 
             <div class="pt-2 border-t flex justify-end">
                 <button onclick="closeModal()" class="px-5 py-2.5 bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold rounded-xl transition-colors">
-                    Close Specification
+                    <span data-i18n="close">Close</span>
                 </button>
             </div>
         </div>
@@ -229,7 +324,7 @@
     <div id="cert-lightbox" onclick="closeCertLightbox()" class="fixed inset-0 z-50 bg-slate-900/80 backdrop-blur-sm hidden items-center justify-center p-4 transition-all duration-300 cursor-zoom-out">
         <div class="relative max-w-4xl w-full flex flex-col items-center justify-center space-y-3" onclick="event.stopPropagation()">
             <button onclick="closeCertLightbox()" class="absolute -top-10 right-0 text-white/80 hover:text-white flex items-center gap-1 text-xs font-semibold bg-white/10 px-3 py-1.5 rounded-full backdrop-blur-md">
-                <i data-lucide="x" class="w-4 h-4"></i> Close (Esc)
+                <i data-lucide="x" class="w-4 h-4"></i> <span data-i18n="closeEsc">Close (Esc)</span>
             </button>
             <img id="lightbox-img" src="" alt="Certificate Large View" class="max-h-[85vh] w-auto object-contain rounded-2xl shadow-2xl border border-white/20">
             <p id="lightbox-title" class="text-white font-medium text-sm text-center bg-slate-900/90 px-4 py-2 rounded-xl border border-slate-700/50 backdrop-blur-md"></p>
@@ -239,12 +334,12 @@
     <!-- Footer -->
     <footer class="border-t border-slate-200/80 bg-white/80 backdrop-blur-xs py-8 text-center text-xs text-slate-500">
         <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <p>© <span id="year"></span> Minimal QA Portfolio. All rights reserved.</p>
+            <p>© <span id="year"></span> <span data-i18n="footer">Minimal QA Portfolio. All rights reserved.</span></p>
             <div class="flex items-center gap-4">
-                <a id="github-link" href="#" target="_blank" class="hover:text-sky-600 transition-colors">
-                    <i data-lucide="github" class="w-4 h-4"></i>
+                <a id="github-link" href="#" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" class="hover:text-sky-600 transition-colors">
+                    <img src="https://cdn.simpleicons.org/github/181717" alt="" aria-hidden="true" class="w-4 h-4">
                 </a>
-                <a id="email-link" href="#" class="hover:text-sky-600 transition-colors">
+                <a id="email-link" href="#" aria-label="Send email" class="hover:text-sky-600 transition-colors">
                     <i data-lucide="mail" class="w-4 h-4"></i>
                 </a>
             </div>
@@ -255,10 +350,30 @@
     <div id="project-lightbox" onclick="closeProjectLightbox()" class="fixed inset-0 z-50 bg-slate-900/80 backdrop-blur-sm hidden items-center justify-center p-4 transition-all duration-300 cursor-zoom-out">
         <div class="relative max-w-5xl w-full flex flex-col items-center justify-center space-y-3" onclick="event.stopPropagation()">
             <button onclick="closeProjectLightbox()" class="absolute -top-10 right-0 text-white/80 hover:text-white flex items-center gap-1 text-xs font-semibold bg-white/10 px-3 py-1.5 rounded-full backdrop-blur-md">
-                <i data-lucide="x" class="w-4 h-4"></i> Close (Esc)
+                <i data-lucide="x" class="w-4 h-4"></i> <span data-i18n="closeEsc">Close (Esc)</span>
             </button>
             <img id="project-lightbox-img" src="" alt="Project Image Large View" class="max-h-[85vh] w-auto object-contain rounded-2xl shadow-2xl border border-white/20">
             <p id="project-lightbox-title" class="text-white font-medium text-sm text-center bg-slate-900/90 px-4 py-2 rounded-xl border border-slate-700/50 backdrop-blur-md"></p>
+        </div>
+    </div>
+
+    <div id="experience-gallery-modal" class="experience-gallery-modal fixed inset-0 z-50 bg-slate-900/85 backdrop-blur-sm hidden items-center justify-center p-4" onclick="closeExperienceGallery()">
+        <div class="experience-gallery-modal__panel" role="dialog" aria-modal="true" aria-label="Internship photo gallery" onclick="event.stopPropagation()">
+            <button type="button" class="experience-gallery-modal__close" onclick="closeExperienceGallery()" data-i18n-aria-label="closeGallery">
+                <i data-lucide="x" class="w-5 h-5" aria-hidden="true"></i>
+            </button>
+            <button type="button" class="experience-gallery-modal__arrow experience-gallery-modal__arrow--prev" onclick="changeExperiencePhoto(-1)" data-i18n-aria-label="previousPhoto">
+                <i data-lucide="chevron-left" class="w-5 h-5" aria-hidden="true"></i>
+            </button>
+            <div id="experience-gallery-view" class="experience-gallery-modal__view"></div>
+            <button type="button" class="experience-gallery-modal__arrow experience-gallery-modal__arrow--next" onclick="changeExperiencePhoto(1)" data-i18n-aria-label="nextPhoto">
+                <i data-lucide="chevron-right" class="w-5 h-5" aria-hidden="true"></i>
+            </button>
+            <div class="experience-gallery-modal__footer">
+                <p id="experience-gallery-caption"></p>
+                <span id="experience-gallery-count"></span>
+            </div>
+            <p class="experience-gallery-modal__note">Mock preview — add your internship photos to replace this placeholder.</p>
         </div>
     </div>
 
