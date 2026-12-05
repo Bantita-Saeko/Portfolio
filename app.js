@@ -58,19 +58,19 @@ const experienceGalleries = {
   yolo: {
     title: "YOLOv7 Project",
     photos: [
-      { src: "", title: "YOLOv7 project photo 1" },
-      { src: "", title: "YOLOv7 project photo 2" },
-      { src: "", title: "YOLOv7 project photo 3" },
+      { src: "./assets/image/YOLOV7_1.jpg", title: "YOLOv7 project photo 1" },
+      { src: "./assets/image/YOLOV7_2.jpg", title: "YOLOv7 project photo 2" },
+      { src: "./assets/image/YOLOV7_3.jpg", title: "YOLOv7 project photo 3" },
       { src: "", title: "YOLOv7 project photo 4" }
     ]
   },
   fusion: {
     title: "3D Modeling & Printing",
     photos: [
-      { src: "", title: "3D model design photo 1" },
-      { src: "", title: "3D model design photo 2" },
-      { src: "", title: "3D printing photo 1" },
-      { src: "", title: "3D printed model photo" }
+      { src: "./assets/image/3DModel_1.jpg", title: "3D model design photo 1" },
+      { src: "./assets/image/3DModel_2.jpg", title: "3D model design photo 2" },
+      { src: "./assets/image/3DModel_3.jpg", title: "3D printing photo 1" },
+      { src: "./assets/image/3DModel_4.jpg", title: "3D printed model photo" }
     ]
   }
 };
@@ -168,11 +168,30 @@ const certificates = [
     date: "",
     image: ""
   },
-  { title: "", issuer: "", date: "", image: "", placeholder: 2 },
-  { title: "", issuer: "", date: "", image: "", placeholder: 3 },
-  { title: "", issuer: "", date: "", image: "", placeholder: 4 },
-  { title: "", issuer: "", date: "", image: "", placeholder: 5 },
-  { title: "", issuer: "", date: "", image: "", placeholder: 6 },
+  { title: "",
+    issuer: "AvoShift",
+    date: "",
+    image: ""
+  },
+  { title: "",
+    issuer: "AvoShift",
+    date: "",
+    image: ""
+  },
+  { title: "",
+    issuer: "AvoShift",
+    date: "",
+    image: ""
+  },
+  { title: "",
+    issuer: "AvoShift",
+    date: "",
+    image: ""},
+  { title: "",
+    issuer: "AvoShift",
+    date: "",
+    image: ""
+  },
   {
     title: "Strategic Software Testing",
     issuer: "Pearson by Coursera",
